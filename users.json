@@ -1,0 +1,114 @@
+{
+  "1": {
+    "password_hash": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+    "created_at": "2026-01-05T18:56:05.966896",
+    "game_data": null
+  },
+  "destroyen": {
+    "password_hash": "58cd26c5e08816fac8cf0fa81ce50cf67ca28b2394be719e2b02cb2b592c6a9a",
+    "created_at": "2026-01-05T18:56:13.235760",
+    "game_data": {
+      "username": "destroyen",
+      "teams": {
+        "Radiant": {
+          "name": "Radiant",
+          "heroes": [
+            {
+              "name": "Axe",
+              "health": 700,
+              "max_health": 700,
+              "mana": 200,
+              "max_mana": 200,
+              "base_damage": 60,
+              "attribute": "Сила",
+              "role": "Оффлейн",
+              "level": 1,
+              "experience": 0,
+              "gold": 1000,
+              "artifacts": [],
+              "type": "StrengthHero"
+            },
+            {
+              "name": "Sniper",
+              "health": 550,
+              "max_health": 550,
+              "mana": 250,
+              "max_mana": 250,
+              "base_damage": 55,
+              "attribute": "Ловкость",
+              "role": "Керри",
+              "level": 1,
+              "experience": 0,
+              "gold": 800,
+              "artifacts": [],
+              "type": "AgilityHero"
+            }
+          ],
+          "kills": 0,
+          "victories": 0
+        },
+        "Dire": {
+          "name": "Dire",
+          "heroes": [
+            {
+              "name": "Pudge",
+              "health": 648,
+              "max_health": 700,
+              "mana": 200,
+              "max_mana": 200,
+              "base_damage": 60,
+              "attribute": "Сила",
+              "role": "Оффлейн",
+              "level": 1,
+              "experience": 0,
+              "gold": 900,
+              "artifacts": [],
+              "type": "StrengthHero"
+            },
+            {
+              "name": "Phantom Assassin",
+              "health": 550,
+              "max_health": 550,
+              "mana": 250,
+              "max_mana": 250,
+              "base_damage": 55,
+              "attribute": "Ловкость",
+              "role": "Керри",
+              "level": 1,
+              "experience": 0,
+              "gold": 700,
+              "artifacts": [],
+              "type": "AgilityHero"
+            }
+          ],
+          "kills": 0,
+          "victories": 0
+        },
+        "loh": {
+          "name": "loh",
+          "heroes": [
+            {
+              "name": "egor",
+              "health": 381,
+              "max_health": 500,
+              "mana": 350,
+              "max_mana": 350,
+              "base_damage": 50,
+              "attribute": "Интеллект",
+              "role": "Керри",
+              "level": 1,
+              "experience": 0,
+              "gold": 600,
+              "artifacts": [],
+              "type": "IntelligenceHero"
+            }
+          ],
+          "kills": 0,
+          "victories": 0
+        }
+      },
+      "inventory": [],
+      "created_at": "2026-01-05T18:56:19.413423"
+    }
+  }
+}
